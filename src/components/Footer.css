@@ -1,0 +1,67 @@
+.footer {
+  background: #111827;
+
+  color: white;
+
+  margin-top: 60px;
+
+  padding: 50px 40px;
+}
+
+.footer-container {
+  display: flex;
+
+  justify-content: space-between;
+
+  flex-wrap: wrap;
+
+  gap: 40px;
+}
+
+.footer-info {
+  max-width: 400px;
+}
+
+.footer-info h2 {
+  margin-top: 0;
+}
+
+.footer-info p {
+  color: #d1d5db;
+
+  line-height: 1.6;
+}
+
+.team-section {
+  display: flex;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+}
+
+.team-card {
+  background: #1f2937;
+
+  padding: 20px;
+
+  border-radius: 12px;
+
+  min-width: 180px;
+
+  transition: 0.3s;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+}
+
+.team-card h3 {
+  margin-top: 0;
+
+  color: #2563eb;
+}
+
+.team-card p {
+  color: #d1d5db;
+}

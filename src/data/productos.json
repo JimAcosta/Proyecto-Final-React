@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "nombre": "Royal Canin Medium Adult",
+    "precio": 28500,
+    "imagen": "https://imgs.search.brave.com/b9U6JrvqONwuK6i_6at5WZ8BNVUzgokODAcQHKtk2nA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hY2Ru/LXVzLm1pdGllbmRh/bnViZS5jb20vc3Rv/cmVzLzAwNi80ODIv/MzQ5L3Byb2R1Y3Rz/L21lZGl1bS1hZHVs/dC05ZTljZTdiNjFi/NzlkNmY4OTgxNzU2/NDc3MTA1MzgyMS00/ODAtMC53ZWJw",
+    "descripcion": "Alimento balanceado premium para perros adultos medianos."
+  },
+  {
+    "id": 2,
+    "nombre": "Pro Plan Puppy Pollo y Arroz",
+    "precio": 31200,
+    "imagen": "https://imgs.search.brave.com/N0K8IOqmW4lHzLA5B7Y4xDvm9gXd4fiwt_LMARRMw6A/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9kb2pp/dzJtOXR2djA5LmNs/b3VkZnJvbnQubmV0/Lzc3MDIxL3Byb2R1/Y3QvTV9jNjM5NjM1/NDEuanBnPzQ2JnQ9/MTc3NzQ3ODM2Ng",
+    "descripcion": "Alimento para cachorros con proteína de pollo."
+  },
+  {
+    "id": 3,
+    "nombre": "Whiskas Adulto Carne",
+    "precio": 9200,
+    "imagen": "https://imgs.search.brave.com/f6XFExQWjzkUew6d7toYmZJSW4nFgb-CGyWahsz7Mgo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/d2hpc2thcy5jb20u/YXIvY2RuLWNnaS9p/bWFnZS9mb3JtYXQ9/YXV0byxxPTkwL3Np/dGVzL2cvZmlsZXMv/Zm5temRmNDkyMS9m/aWxlcy8yMDIyLTEy/Lzc3OTc0NTM5NzIz/MzgtcHJvZHVjdC1p/bWFnZS0xLnBuZw",
+    "descripcion": "Alimento seco para gatos adultos sabor carne."
+  },
+  {
+    "id": 4,
+    "nombre": "Juguete Mordillo Hueso",
+    "precio": 6500,
+    "imagen": "https://imgs.search.brave.com/-zGUERkxfUpipxCp8eSv2RgeFVMmXqtUTIk3gvXyYeg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9odHRw/Mi5tbHN0YXRpYy5j/b20vRF9OUV9OUF85/NTU0ODItTUxBODE4/MzkxMTIyOTlfMDEy/MDI1LU8ud2VicA",
+    "descripcion": "Mordillo resistente para perros medianos y grandes."
+  },
+  {
+    "id": 5,
+    "nombre": "Rascador para Gatos",
+    "precio": 18000,
+    "imagen": "https://imgs.search.brave.com/OcuRgNG8KumucstWYoJ1n30aTaY5hfEUWoQDmHzL29g/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wZXRz/Y2VudGVyLmNvbS5h/ci93cC1jb250ZW50/L3VwbG9hZHMvMjAy/NC8wNi9SYXNjYWRv/ci1CZW5pdG8tMS5w/bmc",
+    "descripcion": "Rascador con base reforzada y juguete colgante."
+  },
+  {
+    "id": 6,
+    "nombre": "Correa Retráctil 5m",
+    "precio": 14500,
+    "imagen": "https://imgs.search.brave.com/6too8JEgLAaeP9lo9nlQtf64OkXbeGumtLKx5VKHXgI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9odHRw/Mi5tbHN0YXRpYy5j/b20vRF9RX05QXzJY/Xzg0MDUyMS1NTFU3/NTkxNzEzNDI0NF8w/NDIwMjQtVi53ZWJw",
+    "descripcion": "Correa extensible con mango ergonómico."
+  },
+  {
+    "id": 7,
+    "nombre": "Cama Suave para Mascotas",
+    "precio": 24000,
+    "imagen": "https://imgs.search.brave.com/3nz8WCCT1_nYzP6zWNHMlOPc1_zrNzLRmTfPa3VMD-s/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9odHRw/Mi5tbHN0YXRpYy5j/b20vRF9RX05QXzJY/XzkyOTIyNi1NTEE3/Nzg5MjgxNTQxOF8w/ODIwMjQtVi53ZWJw",
+    "descripcion": "Cama acolchonada para perros y gatos."
+  },
+  {
+    "id": 8,
+    "nombre": "Shampoo para Perros",
+    "precio": 7800,
+    "imagen": "https://imgs.search.brave.com/_Dqcf_Egx8WGimrbjmbFuyfnfvBFvumerJapYgTcke0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9odHRw/Mi5tbHN0YXRpYy5j/b20vRF9RX05QXzJY/Xzc3NTA2Ni1NTEE3/NjQ3ODc2NTkzMl8w/NTIwMjQtVi53ZWJw",
+    "descripcion": "Shampoo hipoalergénico con aroma suave."
+  },
+  {
+    "id": 9,
+    "nombre": "Plato Antideslizante Acero",
+    "precio": 5600,
+    "imagen": "https://imgs.search.brave.com/dWopERiFWXe_OyhmxsMhAVnIWEb2ttVyvOWgZejHfr0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9qb2lu/ZXQtaW1hZ2VzLWJ1/Y2tldC5zMy51cy1l/YXN0LTEuYW1hem9u/YXdzLmNvbS93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyNS8wOC83/Mzg1MC53ZWJw",
+    "descripcion": "Plato de acero inoxidable para comida o agua."
+  },
+  {
+    "id": 10,
+    "nombre": "Snack Dental Canino",
+    "precio": 4900,
+    "imagen": "https://imgs.search.brave.com/-XiSaNxNxGbuIxwpJfHsxEcIALfybg1wAFxSr2FyQts/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NTEybjNGQ01zWlMu/anBn",
+    "descripcion": "Snack que ayuda a mantener dientes limpios."
+  },
+  {
+    "id": 11,
+    "nombre": "Transportadora para Gatos",
+    "precio": 35500,
+    "imagen": "https://imgs.search.brave.com/AtwOPBBvEzQLWYhUKAMNoI_iHUShWGtUZeUhdWFhGSI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NDF2SE1yWlJPZkwu/anBn",
+    "descripcion": "Transportadora segura y ventilada."
+  },
+  {
+    "id": 12,
+    "nombre": "Pelota Interactiva para Perros",
+    "precio": 7300,
+    "imagen": "https://imgs.search.brave.com/acIhpZQE1dh8ipFYzJYpkwiM3IGuQ5-BDzA7a_79aQg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9odHRw/Mi5tbHN0YXRpYy5j/b20vRF9OUV9OUF84/MjQ3MzgtTUxBNzk2/MzU2MDE0MDJfMTAy/MDI0LU8ud2VicA",
+    "descripcion": "Pelota resistente ideal para juegos."
+  },
+  {
+    "id": 13,
+    "nombre": "Arena Sanitaria para Gatos",
+    "precio": 12500,
+    "imagen": "https://imgs.search.brave.com/PbKR2QjbWwu4AQdY9slB938aKcbx_133yVylG59MY6g/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/c3VwZXJ6b28uY2wv/b24vZGVtYW5kd2Fy/ZS5zdGF0aWMvLS9T/aXRlcy1TdXBlclpv/by1tYXN0ZXItY2F0/YWxvZy9kZWZhdWx0/L2R3M2Q2YTE4OTYv/aW1hZ2VzL2E1M2Qz/LWFyZW5hLW1vY2t1/cC0xMGsuanBn",
+    "descripcion": "Arena aglomerante con control de olores."
+  },
+  {
+    "id": 14,
+    "nombre": "Arnés Ajustable para Perro",
+    "precio": 11200,
+    "imagen": "https://imgs.search.brave.com/s2iYiMzB4Dewdqc4XYRWTOWKJo90rYcLGOtuiIOu8Fc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMtbmEuc3NsLWlt/YWdlcy1hbWF6b24u/Y29tL2ltYWdlcy9J/LzcxcXNETUdndVpM/LmpwZw",
+    "descripcion": "Arnés cómodo y ajustable para paseos."
+  },
+  {
+    "id": 15,
+    "nombre": "Fuente de Agua Automática",
+    "precio": 42900,
+    "imagen": "https://imgs.search.brave.com/ZT1B5vxt70mvkWu7D-Y0IeqMx-yUiYnc8LabgiCWnyQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9odHRw/Mi5tbHN0YXRpYy5j/b20vRF9RX05QXzJY/Xzk4Njc0OS1NTEE4/MjQ1NzMyNzg1OF8w/MjIwMjUtRS53ZWJw",
+    "descripcion": "Fuente eléctrica para mantener agua fresca."
+  }
+]

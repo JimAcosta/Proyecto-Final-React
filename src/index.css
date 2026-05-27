@@ -1,0 +1,17 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background: #ddd;
+}
+
+footer {
+  background: #222;
+  color: white;
+  padding: 20px;
+}
