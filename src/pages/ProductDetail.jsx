@@ -16,7 +16,7 @@ const ProductDetail = () => {
 
   useEffect(() => {
 
-    fetch("/src/data/productos.json")
+    fetch("/productos.json")
       .then((res) => res.json())
       .then((data) => {
 
